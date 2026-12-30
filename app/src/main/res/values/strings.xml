@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Minuteur à œufs</string>
+    <string name="soft">Coque</string>
+    <string name="medium">Mollet</string>
+    <string name="hard">Dur</string>
+    <string name="minutes">%1$d min</string>
+    <string name="status_ready">Œuf dans l\'eau bouillante, puis touche le jaune</string>
+    <string name="status_running">Cuisson en cours</string>
+    <string name="status_paused">En pause</string>
+    <string name="status_done">C\'est prêt ! Passe l\'œuf sous l\'eau froide</string>
+    <string name="start">Démarrer</string>
+    <string name="pause">Mettre en pause</string>
+    <string name="reset">Réinitialiser</string>
+</resources>
